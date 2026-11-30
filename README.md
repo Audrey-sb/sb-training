@@ -1,4 +1,6 @@
 # sb-training
 My 2 week goals
 <br>
-created day1 branch
+this is day1  branch
+
+
