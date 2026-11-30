@@ -1,55 +1,54 @@
 <!DOCTYPE html>
-<html>
- <head>
- 	<title>About Me</title>
- </head>
- <body>
- 	<h1>Hi I'm Audrey</h1>
- 	<nav>
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-</nav>
-<section id="about">
- <h2>About</h2>
-  <img src="image.jpg" alt="My picture" width="200" height="200"></a>
-  <p>I'm an intern at StrategyByte.This profile is for training purpose.</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me</title>
+</head>
+<body>
+  <h1>Hi I'm Audrey</h1>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <img src="image.jpg" alt="My picture" width="200" height="200">
+    <p>I'm an intern at StrategyByte. This profile is for training purpose.</p>
   </section>
+
   <section id="skills">
-  <h2>Skills:</h2>
-  <ul>
-    <li>C</li>
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>Git & Github</li>
-  </ul>
+    <h2>Skills</h2>
+    <ul>
+      <li>C</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Git & Github</li>
+    </ul>
   </section>
-    <section id="projects">
-  <h2>Project</h2>
-  <p>Soon going to build dedicated capstone for this training</p>
- </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Soon going to build dedicated capstone for this training</p>
+  </section>
+
   <h3>Contact</h3>
-<form>
-    <form action="#" method="POST">
-  	
-  	<label>Name</label>
-  	<input type="text" name="Name"
-  	placeholder="Enter">
- 
-  <br>
-  
+  <form action="#" method="POST">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter">
+    <br>
 
-  	<label>Email</label>
-  	<input type="email" name="email">
-  
-  <br>
- 
- 	<label>Message</label>
-     <textarea name="message"></textarea>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+    <br>
 
- <input type="submit" name="submit" value="submit">
+    <label for="message">Message</label>
+    <textarea id="message" name="message"></textarea>
+    <br>
+
+    <input type="submit" value="Submit">
   </form>
-</form>
- </body>
-
+</body>
 </html>
