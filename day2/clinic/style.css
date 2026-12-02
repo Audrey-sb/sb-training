@@ -1,0 +1,268 @@
+/* CSS Variables */
+:root {
+    --primary-color: #0B1F3A;
+    --secondary-color: #3682F4;
+    --background-color: #F5F8FC;
+    --text-color: #333333;
+    --white: #FFFFFF;
+    --card-background: #FFFFFF;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.section-padding {
+    padding: 4rem 6%;
+}
+
+
+/* Header */
+.site-header {
+    background-color: var(--white);
+    padding: 1.2rem 6%;
+    border-bottom: 1px solid #E5EAF0;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: var(--secondary-color);
+}
+
+.nav-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.7rem 1.3rem;
+    border-radius: 0.4rem;
+}
+
+
+/* Hero Section */
+.hero {
+    padding: 4rem 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.eyebrow {
+    color: var(--secondary-color);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.08rem;
+    margin-bottom: 0.8rem;
+}
+
+.hero h1 {
+    color: var(--primary-color);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+}
+
+.hero-description {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+    max-width: 35rem;
+}
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.9rem 1.5rem;
+    border-radius: 0.4rem;
+    font-weight: bold;
+}
+
+.primary-button:hover,
+.nav-button:hover {
+    background-color: var(--primary-color);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 0.8rem;
+    object-fit: cover;
+}
+
+
+/* Section Headings */
+.section-heading {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.section-heading h2 {
+    color: var(--primary-color);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 0.7rem;
+}
+
+
+/* Services Section */
+.services {
+    background-color: #EAF2FC;
+}
+
+.service-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.service-card {
+    background-color: var(--card-background);
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.service-card img {
+    width: 100%;
+    height: 13rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-bottom: 0.7rem;
+}
+
+
+/* Opening Hours */
+.opening-hours {
+    background-color: var(--white);
+}
+
+.hours-container {
+    max-width: 35rem;
+    margin: 0 auto;
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 0.7rem;
+}
+
+.hours-container p {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #DCE3EB;
+}
+
+.hours-container p:last-child {
+    border-bottom: none;
+}
+
+
+/* Footer */
+.site-footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 3rem 6% 1.5rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.footer-content h2,
+.footer-content h3 {
+    margin-bottom: 0.8rem;
+}
+
+.copyright {
+    border-top: 1px solid #53647A;
+    padding-top: 1.2rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .service-container {
+        flex-direction: row;
+    }
+
+    .service-card {
+        flex: 1;
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+}
