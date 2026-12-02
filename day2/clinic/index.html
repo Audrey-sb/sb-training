@@ -9,7 +9,6 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-<script src="js-basics.js"></script>
 <body>
 
     <!-- Header -->
@@ -17,7 +16,9 @@
         <nav class="navbar">
             <a href="#" class="logo">Parkside Dental</a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#hours">Opening Hours</a></li>
@@ -25,11 +26,6 @@
             </ul>
 
             <a href="#contact" class="nav-button">Book Now</a>
-            <a href="#" class="logo">Parkside Dental</a>
-
-<button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-
-<ul class="nav-links" id="nav-links">
         </nav>
     </header>
 
@@ -171,5 +167,6 @@
 
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
