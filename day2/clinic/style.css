@@ -238,7 +238,23 @@ img {
     font-size: 0.85rem;
 }
 
+.menu-toggle {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
 
+.nav-links {
+    display: none;
+}
+
+.nav-links.open {
+    display: flex;
+}
 /* Desktop Layout */
 @media (min-width: 768px) {
 
@@ -264,5 +280,12 @@ img {
         flex-direction: row;
         justify-content: space-between;
         align-items: flex-start;
+    }
+        .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
     }
 }

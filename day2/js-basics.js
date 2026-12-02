@@ -61,3 +61,10 @@ const bookings = [
 const total = bookings.reduce((sum, booking) => sum + booking.price, 0);
 
 console.log(`Total bookings: ${formatAUD(total)}`);
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector("#nav-links");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+});
